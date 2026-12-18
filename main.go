@@ -8,7 +8,7 @@ import (
 )
 
 // version은 push마다 바꿔 어떤 커밋이 응답하는지 확인한다.
-const version = "v4"
+const version = "v5"
 
 func main() {
 	port := os.Getenv("PORT")
